@@ -1,3 +1,1 @@
-# Replace this comment with the exact authorized seller declaration supplied by your advertising network.
-# Example format only (do not publish this example as your own):
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8217620482227649, DIRECT, f08c47fec0942fa0
