@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101114">
   <meta name="description" content="Meet Mr Proud Production, an independent game studio making games to play, share, and remember.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <title>Mr Proud Production — Games made to play</title>
   <style>
     :root { color-scheme: dark; --bg:#101114; --panel:#191a20; --text:#f7f5f2; --muted:#aaa8b1; --accent:#ffbd59; --line:#2c2d35; }
@@ -27,15 +28,20 @@
     section { padding:64px 0; }
     h2 { margin:0 0 12px; font-size:clamp(2rem,4vw,3rem); letter-spacing:-.04em; }
     .section-intro { max-width:620px; margin:0 0 28px; color:var(--muted); }
+    .games-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
     .game-card { display:grid; grid-template-columns:150px 1fr; gap:24px; align-items:center; padding:24px; border:1px solid var(--line); border-radius:20px; background:var(--panel); }
-    .game-art { display:grid; aspect-ratio:1; place-items:center; border-radius:15px; background:linear-gradient(145deg,#393044,#20212a 70%); color:var(--accent); font-size:2.4rem; font-weight:900; }
+    .game-art { display:block; width:100%; aspect-ratio:1; border-radius:15px; object-fit:cover; }
     .game-card h3 { margin:0 0 6px; font-size:1.4rem; }
     .game-card p { margin:0; color:var(--muted); }
+    .game-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:13px; }
+    .game-link { display:inline-block; padding:7px 12px; border-radius:999px; background:var(--accent); color:#20170b; font-size:.84rem; font-weight:800; text-decoration:none; }
+    .game-link:hover { filter:brightness(1.08); }
     .status { display:inline-block; margin-top:13px; padding:4px 10px; border:1px solid #554629; border-radius:999px; color:var(--accent); font-size:.82rem; }
     .about { max-width:750px; color:var(--muted); font-size:1.08rem; }
     footer { margin-top:36px; padding:26px 0; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
     .footer-row { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
     footer a { margin-left:18px; text-decoration:none; }
+    @media (max-width:850px) { .games-grid { grid-template-columns:1fr; } }
     @media (max-width:600px) { .hero { padding:72px 0; } .navlinks { gap:13px; font-size:.85rem; } .brand { max-width:145px; line-height:1.2; } .game-card { grid-template-columns:1fr; } .game-art { max-width:130px; } }
   </style>
 </head>
@@ -56,16 +62,29 @@
     <section class="wrap" id="games">
       <div class="eyebrow">The lineup</div>
       <h2>Our games</h2>
-      <p class="section-intro">We’re working on bringing our games here. Check back soon for game announcements, store links, and updates.</p>
-      <article class="game-card">
-        <div class="game-art" aria-hidden="true">MP</div>
-        <div>
-          <h3>More games coming soon</h3>
-          <p>Game details and links will appear here as titles are announced.</p>
-          <span class="status">In the works</span>
-        </div>
-      </article>
-      <!-- Replace the card above with a card for each published game, including its real title, description, art, and store link. -->
+      <p class="section-intro">Try our games through Google Play testing.</p>
+      <div class="games-grid">
+        <article class="game-card">
+          <img class="game-art" src="assets/last-battalion.svg" alt="Last Battalion game art">
+          <div>
+            <h3>Last Battalion</h3>
+            <p>An action-packed battle experience with fast gameplay and a bold, original battlefield.</p>
+            <div class="game-actions">
+              <a class="game-link" href="https://play.google.com/apps/testing/com.mrproud.lastbattalion" target="_blank" rel="noopener noreferrer">Join Play testing</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <img class="game-art" src="assets/pin-treasure.svg" alt="Pin and Treasure game art">
+          <div>
+            <h3>Pin &amp; Treasure</h3>
+            <p>A clever puzzle adventure about pins, colorful treasures, and unlocking every chest.</p>
+            <div class="game-actions">
+              <a class="game-link" href="https://play.google.com/apps/testing/com.mrproud.pin_treasure" target="_blank" rel="noopener noreferrer">Join Play testing</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
     <section class="wrap" id="about">
       <div class="eyebrow">Who we are</div>

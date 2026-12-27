@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Last Battalion</title>
+  <desc id="desc">Stylized blue armored soldier holding a golden weapon.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#70c5ff"/><stop offset=".62" stop-color="#f9b56b"/><stop offset="1" stop-color="#f6d39a"/></linearGradient>
+    <linearGradient id="armor" x2="1" y2="1"><stop stop-color="#aee5ff"/><stop offset=".45" stop-color="#3180c7"/><stop offset="1" stop-color="#123a76"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="62" fill="url(#sky)"/>
+  <circle cx="472" cy="145" r="75" fill="#fff" opacity=".18"/>
+  <path d="M0 390 C130 330 280 360 600 270 V600 H0Z" fill="#5b8893"/>
+  <path d="M0 430 C160 390 340 430 600 340 V600 H0Z" fill="#9aaf78"/>
+  <g transform="translate(105 48)">
+    <ellipse cx="210" cy="490" rx="145" ry="24" fill="#31536a" opacity=".35"/>
+    <path d="M145 268L126 390l-55 82h95l44-128z" fill="#1e4f8d"/>
+    <path d="M275 268l28 122 76 82h-98l-64-128z" fill="#163f76"/>
+    <rect x="128" y="238" width="178" height="208" rx="55" fill="url(#armor)" stroke="#183b70" stroke-width="10"/>
+    <path d="M155 252l42-55h61l49 55-23 91H178z" fill="#3f94d5" stroke="#173c70" stroke-width="10"/>
+    <rect x="163" y="118" width="105" height="132" rx="42" fill="#28558e" stroke="#173c70" stroke-width="10"/>
+    <path d="M178 132h75v60h-75z" fill="#67bbef"/>
+    <path d="M164 150l-31 18v62l42 21 22-34zM267 150l31 18v62l-42 21-22-34z" fill="#346fa9" stroke="#173c70" stroke-width="8"/>
+    <rect x="175" y="163" width="82" height="27" rx="13" fill="#13283e"/>
+    <path d="M183 176h66" stroke="#ccecff" stroke-width="5" opacity=".8"/>
+    <path d="M120 282l-63 65 34 34 79-70z" fill="#397bb6" stroke="#173c70" stroke-width="9"/>
+    <path d="M290 282l84 47 18-25-70-74z" fill="#397bb6" stroke="#173c70" stroke-width="9"/>
+    <g transform="rotate(-18 286 300)">
+      <rect x="270" y="280" width="210" height="48" rx="13" fill="#e39b2a" stroke="#70451a" stroke-width="8"/>
+      <rect x="410" y="292" width="70" height="24" rx="8" fill="#8bd8e9"/>
+      <rect x="248" y="266" width="52" height="76" rx="12" fill="#31598a" stroke="#173c70" stroke-width="8"/>
+    </g>
+  </g>
+  <path d="M38 552h524" stroke="#d8b66d" stroke-width="8" opacity=".7"/>
+  <g fill="#ffcf55"><circle cx="55" cy="520" r="6"/><circle cx="520" cy="500" r="8"/><circle cx="545" cy="535" r="5"/></g>
+</svg>

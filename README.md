@@ -8,6 +8,11 @@ A static website for the Mr Proud Production game studio.
 - `privacy.html` — privacy policy starter template
 - `app-ads.txt` — placeholder file for authorized digital sellers
 
+## Games
+
+- Last Battalion — [Google Play testing](https://play.google.com/apps/testing/com.mrproud.lastbattalion)
+- Pin & Treasure — [Google Play testing](https://play.google.com/apps/testing/com.mrproud.pin_treasure)
+
 ## Before publishing
 
 1. Update `index.html` with each game's title, artwork, description, and genuine store links.
